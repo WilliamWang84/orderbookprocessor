@@ -1,0 +1,30 @@
+Instructions
+
+
+
+For Windows (MSVC)
+
+1. stream_generator.cpp
+stream_generator <test_file_name> [test_file_size_in_MB]
+> stream_generator test_input.bin 2
+
+2. orderbook_processor.cpp
+(orderbook_processor <depth_level>  <  <input_file>) [ >  output_file]
+> (orderbook_processor 5 < input1.bin) > output1.log
+
+
+
+For Linux (gcc 9)
+
+1. stream_generator.cpp
+./stream_generator <test_file_name> [test_file_size_in_MB]
+$ ./stream_generator input3.bin 3
+
+2. orderbook_processor.cpp
+cat <input_file> | ./orderbook_processor <depth_level>
+$ cat input3.bin | ./orderbook_processor 5
+
+
+ 
+<parameter1> - Mandatory parameters
+[parameter2] - Optional parameters
